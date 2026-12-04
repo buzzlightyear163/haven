@@ -110,4 +110,48 @@ Next on the chart: more quantum coins join the basket as they bridge to Solana.
 havenbuys.fun
 ```
 
+## Fler inlägg efter launch
+**4. Efter första köprundan – kvittot** (~355 tecken). Kräver att treasury-plånboken är inlagd på sajten. Fyll i siffrorna från Solscan. Bifoga: skärmdump av treasury-sektionen.
+```text
+Round 1 is done. [X] SOL in trading fees went out from the public treasury wallet:
+
+→ [X] ZEC
+→ [X] QTC
+→ [X] SOL of $HAVEN bought back
+
+70% into the basket, 30% back into $HAVEN, same as every round. Each swap is on Solscan, linked from havenbuys.fun
+
+The rounds run by hand for now, all from one wallet, so you can check every one yourself.
+```
+**5. Före 9 dec – sektortavlan i siffror** (~494 tecken). Fyll i procenten från sektortavlan (efter 9 dec visar den 7 dagar i stället). Bifoga: skärmdump av sektortavlan.
+```text
+Since the NSA warning on Dec 2:
+
+Bitcoin [-X%]
+Quantum-resistant coins [+X%]
+
+Most of that sector can't be bought on Solana. HAVEN buys the part that can: trading fees buy ZEC and QTC into an open treasury, 30% buys back $HAVEN.
+
+Live board: havenbuys.fun
+
+ZEC since the warning: [+X%]
+QTC since the warning: [+X%]
+
+QRL, Abelian, QANplatform and Nervos live on their own chains, so the engine skips them. If one of them bridges to Solana with a deep enough pool, it goes on the board.
+```
+**6. När som helst – checkern** (~355 tecken). Kolla QTC och BONK själv innan, betygen kan ändras. Bifoga: ett av checker-korten.
+```text
+What grade does your bag get against Q-day?
+
+Paste any CA at havenbuys.fun/#check and the engine stamps it:
+
+Moored: quantum-resistant, and the engine buys it
+Watch: quantum-resistant, not bought yet
+Exposed: not a quantum coin, C at best
+
+QTC came out A, moored. BONK came out C, exposed. Every check comes with a card you can post.
+
+Reply with yours.
+```
+
 Dubbelkolla länken innan launch-inlägget går ut och CA:n innan svaret går ut.
