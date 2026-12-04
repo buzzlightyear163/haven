@@ -44,7 +44,7 @@ Om nätverket inte svarar visar sajten en snapshot från 4 dec 07:12 UTC och lam
 - `api/sector.js` – CoinGecko-kategorin + BTC/ETH/SOL, cachad 2 min (så alla besökare inte slår i CoinGeckos gratisgräns)
 - `api/jup.js` – Jupiter-sökning som reserv om webbläsaren inte når Jupiter
 - `og.png`, `fav.png` – länkförhandsvisning och favicon
-- `grafik/` – pfp, banner (hörnet nere till vänster tomt), launch, og, fav, profile.png (X-profil-preview), `x-kit.md` och `varianter/` (alternativ B och C)
+- `grafik/` – pfp (keramiskt marinblått H på papperston, magenta ruta), banner (hörnet nere till vänster tomt), launch, og, fav, profile.png (X-profil-preview), `x-kit.md` och `varianter/` (alternativ B och C)
 
 ## Deploy
 
