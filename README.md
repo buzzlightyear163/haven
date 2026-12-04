@@ -11,7 +11,7 @@ Creator fees köper de kvantsäkra coins som går att handla på Solana (idag ZE
 
 Krok: 2 dec 2026 uppmanade NSA alla att byta till kvantsäker kryptering, åtta stora techbolag skrev under, BTC hade sin värsta dag på två år och "quantum-resistant"-coins gick åt andra hållet. Alla "since 2 Dec"-siffror räknas från det datumet.
 
-Stil: sjökort (ljust papper, marinblått bläck, magenta accent). Typsnitt Archivo + Newsreader italic + Martian Mono. Logga: H med gallerrutor som tvärslå.
+Stil: sjökort (ljust papper, marinblått bläck, magenta accent). Typsnitt Archivo + Newsreader italic + Martian Mono. Logga: H med gallerrutor som tvärslå. Pfp: keramiskt marinblått H med lysande magenta ruta på papperston (grafik/pfp.jpg).
 
 ## Vad som är riktigt / larp
 
