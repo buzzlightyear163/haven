@@ -32,29 +32,31 @@ Creator fees buy the quantum-resistant coins that trade on Solana.
 Webbplats: havenbuys.fun (fylls i när launch-inlägget postas)
 Plats: Haven Basin, Solana
 
-## Launch-inlägget (~1 035 tecken, vecket direkt efter länken)
+## Launch-inlägget (~1 150 tecken, vecket direkt efter länken)
 Bifoga: grafik/launch.jpg
 ```text
-The NSA told everyone to switch to quantum-resistant encryption. Bitcoin had its worst day in two years. Quantum coins went the other way.
+Q-day fear is dumping Bitcoin. Quantum-resistant coins are the one sector going up, and most of them aren't on Solana.
 
-HAVEN is live. Creator fees buy the quantum coins you can trade on Solana, ZEC and QTC, into an open treasury.
+HAVEN buys them for you. Creator fees buy ZEC and QTC on Solana into an open treasury, and 30% buys back $HAVEN.
 
-havenbuys.fun
+Live: havenbuys.fun
 
-Most of that sector lives on other chains. Holding it means bridges, exchanges and a pile of wallets.
+No bridges, no exchange accounts, no pile of wallets. The engine does the chasing.
 
-HAVEN does the chasing for you:
+What's on the site, live right now:
 
-→ Sector board: every coin in the quantum-resistant list against Bitcoin since the NSA warning, live
-→ Engine board: five checks per coin on Jupiter. Would buy, watch or skip, with the reason
+→ Sector board: every quantum-resistant coin against Bitcoin since the NSA warning
+→ Engine board: five checks per coin on Jupiter. Would buy, watch or skip, and the reason
 → Check a coin: paste any CA, get a grade and a card to post
 → Treasury: everything it buys sits in a public wallet you can open on Solscan
 
-Where the fees go:
+Where every fee goes:
 70% buys the basket, weighted by liquidity, max 60% per coin
 30% buys back $HAVEN
 
-At launch the rounds run by hand from that public wallet. Every swap is on-chain.
+INJ and STRK are already on watch. When their pools on Solana get deep enough, the board flips them to buy and they join the basket.
+
+At launch the rounds run by hand from the public wallet. Every swap is on-chain, nothing to take on trust.
 
 Paste your bag into the checker. Inside the wall, or out in the swell?
 
