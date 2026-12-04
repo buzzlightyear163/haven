@@ -32,7 +32,7 @@ Om nätverket inte svarar visar sajten en snapshot från 4 dec 07:12 UTC och lam
 
 - `ca` – mint-adressen. Tom = "posted here and on X at launch". Slutar den på `pump` går köpknapparna till pump.fun, annars Raydium.
 - `x` – länken till X-kontot.
-- `site` – domänen (används i delningskortet).
+- `site` – domänen när den är köpt (används i delningskortet och X-länken). Tom = adressen sajten körs på.
 - `treasuryWallet` – den publika plånboken som köper korgen. Då visas innehav och transaktioner live.
 - `buybackUsd`, `rounds` – uppdateras för hand efter varje runda.
 - Regeln: `minLiq` 250 000, `minVol` 1 000 000, `capPerCoin` 60.
