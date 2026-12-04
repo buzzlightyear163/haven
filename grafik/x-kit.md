@@ -8,23 +8,23 @@ Alternativ:
 - SEAWALL ($SEAWALL) – The swell breaks here. (vågbrytaren som namn)
 - QSAFE ($QSAFE) – The quantum basket on Solana. (säger rakt ut vad det är)
 
-**Handle:** @HavenBuys (samma ord som domänen) · @QHavenFund · @HavenBasket
+**Handle:** @QHavenFund (vald)
 **Domän:** havenbuys.fun (ledig 4 dec, samma mönster som stretchbuys.fun) · qhaven.fun · qdayproof.fun · havenfund.fun
 **Visningsnamn:** HAVEN
 
 Kolla själv att handle är ledigt och att ingen aktiv coin redan kör $HAVEN (Axiom / DexScreener).
 
 ## Kärnmening (postas inte)
-$HAVEN is a buy engine on Solana that turns its creator fees into a basket of quantum-resistant coins (ZEC and QTC via Jupiter) in an open treasury, with 30% buying back $HAVEN.
+$HAVEN is a buy engine on Solana (Raydium LaunchLab) that turns its trading fees into a basket of quantum-resistant coins (ZEC and QTC via Jupiter) in an open treasury, with 30% buying back $HAVEN.
 
 ## Bio
 Manifest (133 tecken):
 ```text
-The NSA said go quantum-safe. Bitcoin sank, quantum coins rose. Creator fees buy the ones that trade on Solana into an open treasury.
+The NSA said go quantum-safe. Bitcoin sank, quantum coins rose. Trading fees buy the ones that trade on Solana into an open treasury.
 ```
 Överblick (135 tecken):
 ```text
-Creator fees buy the quantum-resistant coins that trade on Solana.
+Trading fees buy the quantum-resistant coins that trade on Solana.
 · sector board vs Bitcoin
 · engine: would buy / skip
 · open treasury
@@ -37,7 +37,7 @@ Bifoga: grafik/launch.jpg
 ```text
 Q-day fear is dumping Bitcoin. Quantum-resistant coins are the one sector going up, and most of them aren't on Solana.
 
-HAVEN buys them for you. Creator fees buy ZEC and QTC on Solana into an open treasury, and 30% buys back $HAVEN.
+HAVEN buys them for you. Trading fees buy ZEC and QTC on Solana into an open treasury, and 30% buys back $HAVEN.
 
 Live: havenbuys.fun
 
@@ -64,7 +64,7 @@ Buys what Q-day can't break.
 ```
 Svar 1 – CA (direkt under):
 ```text
-CA: [CA]
+CA: 3SugKNsTPvCaac5FBWUEQzrQ1MhdSjBEKPDec6HXD8cK
 
 This is the only one.
 ```
@@ -72,9 +72,9 @@ This is the only one.
 ## Efter launch
 **1. Första timmarna – CA och kärnan** (247 tecken). Bifoga: grafik/og.jpg
 ```text
-CA: [CA]
+CA: 3SugKNsTPvCaac5FBWUEQzrQ1MhdSjBEKPDec6HXD8cK
 
-HAVEN turns its creator fees into a basket of quantum-resistant coins on Solana. 70% buys ZEC and QTC into a public wallet, 30% buys back $HAVEN.
+HAVEN turns its trading fees into a basket of quantum-resistant coins on Solana. 70% buys ZEC and QTC into a public wallet, 30% buys back $HAVEN.
 
 Board, engine and checker: havenbuys.fun
 ```

@@ -1,13 +1,13 @@
 ```
 Kategori: Köpmotorer
 Tagline: Buys what Q-day can't break.
-Plattform: pump.fun
-CA: (fylls i vid launch)   Domän: havenbuys.fun (förslag, inte köpt)   X: @HavenBuys (förslag)
+Plattform: Raydium LaunchLab (egen platform config)
+CA: 3SugKNsTPvCaac5FBWUEQzrQ1MhdSjBEKPDec6HXD8cK   Domän: havenbuys.fun (förslag, inte köpt)   X: @QHavenFund
 ```
 
 # HAVEN ($HAVEN)
 
-Creator fees köper de kvantsäkra coins som går att handla på Solana (idag ZEC och QTC via Jupiter) och lägger dem i en öppen treasury. 70 % går till korgen, 30 % köper tillbaka $HAVEN. Korgen viktas efter likviditet på Solana, max 60 % per coin.
+Handelsavgifterna köper de kvantsäkra coins som går att handla på Solana (idag ZEC och QTC via Jupiter) och lägger dem i en öppen treasury. 70 % går till korgen, 30 % köper tillbaka $HAVEN. Korgen viktas efter likviditet på Solana, max 60 % per coin.
 
 Krok: 2 dec 2026 uppmanade NSA alla att byta till kvantsäker kryptering, åtta stora techbolag skrev under, BTC hade sin värsta dag på två år och "quantum-resistant"-coins gick åt andra hållet. Alla "since 2 Dec"-siffror räknas från det datumet.
 
