@@ -50,6 +50,9 @@ Om nätverket inte svarar visar sajten en snapshot från 4 dec 07:12 UTC och lam
 
 GitHub → Vercel, Framework **Other**, ingen build. `api/` blir funktioner automatiskt.
 
+- Live: https://haven-self-kappa.vercel.app (Vercel-projekt `haven`)
+- När domänen är kopplad: byt `og:image` och `twitter:image` i `index.html` till `https://<domän>/og.png`.
+
 ## Kolla efter deploy
 
 - Typsnitten (Archivo, Newsreader, Martian Mono) laddar.
